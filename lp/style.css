@@ -100,8 +100,10 @@ summary::after{content:"";position:absolute;right:22px;top:50%;width:9px;height:
 details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
 details>div{padding:0 20px 20px}
 details ul{padding-left:1.3em}details p+p,details ul+p{margin-top:10px}
-.who{display:flex;gap:18px;align-items:center;justify-content:center}
-.who img{flex:none;width:76px;border-radius:50%;background:#fff}
+.who{display:flex;gap:32px;align-items:center;max-width:800px}
+.who img{flex:none;width:140px;border-radius:50%}
+.who b{font-size:19px}.who p{margin-top:8px;font-size:15px}
+@media(max-width:760px){.who{flex-direction:column;gap:16px}.who>div>b{display:block;text-align:center}}
 .fix{display:none}
 @media(max-width:760px){
 .hero{padding:22px 0 36px}.hero .in{grid-template-columns:1fr}
