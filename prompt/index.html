@@ -2,54 +2,33 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>貼るだけで文章が仕上がるAIプロンプト｜コバユウ＠事業家</title>
-<meta name="description" content="Brain記事の制作ラインで使っている6役（編集長・ライター・デスク・校正・読者代表・最終判定）を1本に圧縮したプロンプト。公式LINE登録者向け配布ページ。">
-<meta name="theme-color" content="#2f6b43">
+<meta name="description" content="公式LINE登録者向けの配布ページ。コピーしてChatGPTかClaudeに貼ると、執筆から点検、書き直しまで進みます。">
+<meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="../images/06_icon.png">
-<style>
-  :root{--green-900:#1f3d2b;--green-700:#2f6b43;--green-500:#3da35d;--green-100:#e6f6ec;--ink:#1c2620;--muted:#5a6b60;--bg:#f6fbf7;--card:#fff;--line:#dcebe1;--shadow:0 10px 30px rgba(31,61,43,.08);}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;padding:0 16px;}
-  .wrap{max-width:860px;margin:0 auto;padding:48px 0 80px;}
-  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--green-700);background:var(--green-100);padding:6px 14px;border-radius:999px;margin-bottom:18px;}
-  h1{font-size:clamp(22px,4vw,32px);line-height:1.4;color:var(--green-900);margin-bottom:12px;}
-  .lead{color:var(--muted);margin-bottom:28px;}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:24px;margin-bottom:24px;}
-  h2{font-size:18px;color:var(--green-900);margin-bottom:12px;}
-  ol,ul{padding-left:1.4em;}
-  li{margin-bottom:6px;}
-  .bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px;}
-  button{font:inherit;font-weight:700;color:#fff;background:var(--green-700);border:0;border-radius:999px;padding:12px 22px;cursor:pointer;}
-  button:hover{background:var(--green-900);}
-  .status{font-size:14px;color:var(--green-700);min-height:1.5em;}
-  textarea{width:100%;min-height:520px;font:14px/1.7 ui-monospace,Menlo,Consolas,"Yu Gothic",monospace;color:var(--ink);background:#fbfefc;border:1px solid var(--line);border-radius:12px;padding:16px;resize:vertical;}
-  .note{font-size:13px;color:var(--muted);margin-top:10px;}
-  .sig{text-align:right;color:var(--muted);font-size:14px;margin-top:24px;}
-</style>
+<link rel="preload" href="../lp/font/mincho.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../lp/style.css">
+<link rel="stylesheet" href="../lp/perk.css">
+<style>body{padding-bottom:0}</style>
 </head>
 <body>
-<div class="wrap">
-  <span class="eyebrow">公式LINE登録者向け配布</span>
-  <h1>貼るだけで文章が仕上がるAIプロンプト</h1>
-  <p class="lead">私が Brain 記事の制作ラインで実際に動かしている「編集長・ライター・デスク・校正・読者代表・最終判定」の 6 役の判定基準を、ChatGPT / Claude の 1 回の会話で回せるように 1 本に圧縮したものです。記事・LP・提案書・メール文・note など、テキストで納品するものなら何にでも使えます。</p>
-
-  <div class="card">
-    <h2>使い方（3ステップ）</h2>
-    <ol>
-      <li>下の「コピーする」を押す（プロンプト全文がコピーされます）</li>
-      <li>ChatGPT / Claude の新しい会話に貼り、最後の「■ 【依頼】」の 4 項目だけ書き換える（テーマ・読者・ゴール・分量）</li>
-      <li>送信。AI が編集長として 3 つだけ質問してくるので答える。あとは自動で 6 役が回り、最終判定 PASS の成果物が出てきます</li>
-    </ol>
-  </div>
-
-  <div class="card">
-    <div class="bar">
-      <button id="copy" type="button">コピーする</button>
-      <span class="status" id="status"></span>
-    </div>
-    <textarea id="prompt" readonly spellcheck="false">あなたは「1人編集部」です。今から私の依頼を、次の 6 つの役を順番に自分で演じて仕上げてください。役を飛ばしたり、まとめて 1 回で済ませたりしないでください。各役の出力は見出しで区切って、すべて表示してください。
+<header class="top"><div class="in"><b>KOBAYU<small>コバユウ 公式LINE</small></b><a class="sub" href="../sokuhou/">売れ筋速報</a></div></header>
+<main>
+<div class="phero"><div class="ph" role="img" aria-label="夕暮れの街を見るコバユウの後ろ姿"></div><div class="in">
+<p class="ribbon">ご登録ありがとうございます</p><br><span class="pill">貼るだけで文章が仕上がる</span>
+<h1><i>AI</i><br>プロンプト</h1>
+<p class="tags"><span>ChatGPT</span><span>Claude</span><span>コピーして貼るだけ</span></p>
+<div class="price"><span class="seal">1つの<br>会話で</span><span class="big gold">6<i>役が動く</i></span></div>
+<div class="laurels"><div><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg>AIからの質問<span class="num gold">3<i>つ</i></span></div><div><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg>書き換える所<span class="num gold">4<i>項目</i></span></div><div><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg><svg viewBox="0 0 32 94" aria-hidden="true"><ellipse cx="20" cy="10" rx="3.6" ry="8.5" transform="rotate(35 20 10)"/><ellipse cx="13" cy="23" rx="3.6" ry="8.5" transform="rotate(22 13 23)"/><ellipse cx="8" cy="38" rx="3.6" ry="8.5" transform="rotate(8 8 38)"/><ellipse cx="7" cy="54" rx="3.6" ry="8.5" transform="rotate(-8 7 54)"/><ellipse cx="11" cy="69" rx="3.6" ry="8.5" transform="rotate(-26 11 69)"/><ellipse cx="19" cy="82" rx="3.6" ry="8.5" transform="rotate(-46 19 82)"/></svg>チェック役<span class="num gold">4<i>役</i></span></div></div>
+</div></div>
+<div class="cta"><div class="in"><a class="go " href="#copybox">プロンプトを<br>コピーする</a><a class="go gold2" href="../sokuhou/">もうひとつの特典<br>売れ筋速報を読む</a></div></div>
+<section class="cream"><div class="in"><h2>使い方<small>3つの手順で、完成版まで進みます</small></h2>
+<ol class="steps"><li><b>STEP.1</b><h3>コピーして貼る</h3><p>ChatGPTかClaudeの新しい会話に貼ります。</p></li><li><b>STEP.2</b><h3>4項目を書き換える</h3><p>最後の【依頼】にある、テーマ、読者、読了後ゴール、分量です。</p></li><li><b>STEP.3</b><h3>3つの質問に答える</h3><p>答えると、執筆から点検、書き直しまで自動で進みます。</p></li></ol></div></section>
+<section class="grid" id="copybox"><div class="in"><h2><i>プロンプト</i>全文<small>ボタンを押すと、全文をコピーできます</small></h2>
+<div class="copybox"><b>AIプロンプト</b><button class="go" id="copy" type="button">全文をコピーする</button><p class="st" id="status" role="status"></p>
+<textarea id="prompt" readonly spellcheck="false" aria-label="プロンプト全文">あなたは「1人編集部」です。今から私の依頼を、次の 6 つの役を順番に自分で演じて仕上げてください。役を飛ばしたり、まとめて 1 回で済ませたりしないでください。各役の出力は見出しで区切って、すべて表示してください。
 
 ■ 役0：共通ルール（全役が守る。違反は「致命的」扱い）
 ・抽象語で終わらせない。「コンテンツを売る」「発信する」のような表現は禁止。必ず「どのプラットフォームで」「どの数字（金額・件数・日数）で」を両方含める
@@ -100,24 +79,20 @@
 ・読者：（例：副業でnoteを始めて 3 か月、月 1 万円未満で伸び悩んでいる会社員）
 ・読了後ゴール：（例：今日中に Claude Code をインストールし、明日 1 本目の下書きを出せる状態）
 ・分量：（例：本文 3,000 字、パート数 5）</textarea>
-    <p class="note">コピーできない端末では、枠内を長押しして「すべて選択」→「コピー」してください。</p>
-  </div>
-
-  <div class="card">
-    <h2>うまく使うコツ</h2>
-    <ul>
-      <li>役1 の質問 3 つは、面倒でも具体的に答えてください。ここが薄いと、青写真が薄くなり、最後まで薄いままです</li><li>「差し戻し」が 2 周続くときは、依頼の「読者」か「読了後ゴール」が広すぎます。1 人の人物に絞って書き直してください</li><li>長文（1 万字以上）を作るときは、依頼を「構成だけ作る」→「パート 1 だけ書く」→「パート 2 だけ書く」と分けて、そのたびにこのプロンプトを回すと精度が落ちません</li><li>私はこの 6 役を、Claude Code 上で別々の AI エージェントに分担させて動かしています。1 本のプロンプトに圧縮した本版で「どこで品質が決まるか」を体感してから、分業版に進むのが最短です</li>
-    </ul>
-  </div>
-
-  <p class="sig">コバユウ＠事業家（ツキ）</p>
-</div>
+<p class="fine">ボタンでコピーできないときは、枠の中を長押しして「すべて選択」から「コピー」を選んでください。</p></div></div></section>
+<section class="cream"><div class="in"><h2>6つの役が<i>順番に動く</i><small>私がBrainの記事づくりで使っている役割分担です</small></h2>
+<div class="cards"><div><span class="num">1</span><h3>編集長</h3><p>質問を3つして、構成を決める</p></div><div><span class="num">2</span><h3>ライター</h3><p>構成どおりに本文を書く</p></div><div><span class="num">3</span><h3>デスク</h3><p>話のつながりと重複を見る</p></div><div><span class="num">4</span><h3>校正</h3><p>誤字と長すぎる文を洗い出す</p></div><div><span class="num">5</span><h3>読者代表</h3><p>読んだ人が手を動かせるか見る</p></div><div><span class="num">6</span><h3>最終判定</h3><p>基準に届かなければ書き直す</p></div></div></div></section>
+<section class="shine"><div class="in"><h2>うまく使う<i>コツ</i></h2><ul class="tips"><li><b>3つの質問には、具体的に答える</b>ここの答えをもとに構成が決まります。読者がつまずいている場面や、入れたい数字まで書くと、仕上がりが変わります。</li><li><b>差し戻しが2周続いたら、読者を1人に絞る</b>依頼の「読者」か「読了後ゴール」が広すぎる合図です。1人の人物を思い浮かべて書き直してください。</li><li><b>1万字を超えるなら、分けて頼む</b>先に構成だけ作り、そのあとパートごとに書かせると、品質が落ちにくくなります。</li></ul></div></section>
+<div class="cta"><div class="in"><a class="go " href="#copybox">プロンプトを<br>コピーする</a><a class="go gold2" href="../sokuhou/">もうひとつの特典<br>売れ筋速報を読む</a></div></div>
+</main>
+<footer class="end"><div class="band"></div><div class="in"><b>コバユウ＠事業家</b><p>京都市を拠点に活動する事業家。2026結成LP create groupの「ExstTech」代表。現在も様々な事業を挑戦中。ビジネスで役に立つ第一線のAI情報や1からの事業に挑戦する方を支援する情報について発信しています。</p></div></footer>
 <script>
-  const ta=document.getElementById('prompt'), st=document.getElementById('status');
-  document.getElementById('copy').addEventListener('click', async()=>{
-    try{ await navigator.clipboard.writeText(ta.value); st.textContent='コピーしました。ChatGPT / Claude に貼ってください。'; }
-    catch(e){ ta.focus(); ta.select(); document.execCommand('copy'); st.textContent='コピーしました。'; }
-  });
+const ta=document.getElementById('prompt'),st=document.getElementById('status');
+document.getElementById('copy').addEventListener('click',async()=>{
+  let ok=true;
+  try{await navigator.clipboard.writeText(ta.value)}catch(e){ta.focus();ta.select();ok=document.execCommand('copy')}
+  st.textContent=ok?'コピーしました。ChatGPTかClaudeに貼ってください。':'コピーできませんでした。枠の中を長押しして選択してください。';
+});
 </script>
 </body>
 </html>

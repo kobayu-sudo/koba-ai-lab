@@ -1,0 +1,86 @@
+/* 受け取りページと記事ページ用（lp/style.css に足して使う） */
+.top a.sub{background:#8b5f86}
+.go.gold2{background:#a98b4f}
+.phero{background:var(--shine);position:relative;overflow:hidden;padding:34px 0 44px}
+.phero .in{position:relative;z-index:1}
+.phero .ph{position:absolute;right:0;top:0;width:min(58vw,820px);height:calc(100% - 130px);background:url(img/hero.jpg) 50% 22%/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%),linear-gradient(#000 62%,transparent);mask-image:linear-gradient(90deg,transparent,#000 42%),linear-gradient(#000 62%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.phero .laurels{margin-top:34px}
+.postcard{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:2px solid var(--char);color:inherit;text-decoration:none}
+.postcard .tx{padding:26px 30px}
+.postcard h3{font:700 clamp(21px,2.5vw,27px)/1.55 "LP Mincho",serif;margin:8px 0 12px}
+.postcard .read{display:inline-block;margin-top:16px;background:#000;color:#fff;font-weight:700;padding:7px 20px;font-size:15px}
+.postcard:hover .read{background:var(--line)}
+.meta{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;letter-spacing:.02em}
+.meta b{background:#000;color:#fff;padding:1px 10px;font-weight:700}
+.eye{position:relative;overflow:hidden;background:var(--shine);aspect-ratio:1200/630;container-type:inline-size;height:100%;width:100%}
+.eye::before{content:"";position:absolute;inset:0 0 0 44%;background:url(img/hero.jpg) 50% 20%/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.eye>div{position:absolute;left:5.5cqw;top:50%;transform:translateY(-50%)}
+.eye .ribbon{background:linear-gradient(90deg,#cc5533,#b04a86 60%,#7548c4);clip-path:polygon(2cqw 0,100% 0,calc(100% - 2cqw) 100%,0 100%);font-size:3cqw;padding:1.1cqw 5cqw 1.1cqw 4.6cqw}
+.eye strong{display:block;font:700 8.2cqw/1.2 "LP Mincho",serif;margin:2.4cqw 0 1cqw;color:#111}
+.eye strong i{font-style:normal;color:var(--brown)}
+.eye .gold{display:inline-block;font:700 11cqw/1.1 "LP Mincho",serif;transform:skewX(-9deg);transform-origin:0 100%;padding-right:.1em}
+.eye .gold i{font-style:normal;font-size:.42em}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tri div{background:#fff;border:1px solid var(--rule);padding:24px 18px;text-align:center;line-height:1.75}
+.tri .num{display:block;font-size:46px;font-weight:700;line-height:1.25;white-space:nowrap}.tri .num i{font-style:normal;font-size:.45em}
+.tri h3{font-size:17px;line-height:1.6}.tri p{font-size:15px;margin-top:6px}
+/* 締め */
+.end{background:#24242a;color:#fff;padding:0 0 60px;text-align:center}
+.end .band{height:230px;background:url(img/hero.jpg) 50% 14%/cover}
+.end .in{max-width:620px;background:#24242a;margin-top:-54px;padding:34px 26px 0;position:relative}
+.end b{font:400 25px/1.5 "LP Mincho",serif;letter-spacing:.08em;display:block}
+.end p{margin-top:14px;font-size:15px;text-align:left}
+/* 記事 */
+.post{padding:40px 0 70px;background:#fff}
+.post .in{width:min(100% - 40px,1080px);display:grid;grid-template-columns:minmax(0,720px) 260px;gap:0 56px;justify-content:center}
+.post header{grid-column:1/-1;max-width:1036px}
+.post h1{font-size:clamp(28px,4.1vw,46px);line-height:1.45;margin:14px 0 18px;text-wrap:balance}
+.post .eye{margin:22px 0 40px;height:auto}
+.by{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}.by img{width:42px;border-radius:50%}
+.body>p{margin:0 0 1.5em;line-height:2.05}
+.body h2{font-size:clamp(23px,2.9vw,31px);line-height:1.55;text-align:left;margin:72px 0 24px;padding:0 0 14px;border-bottom:2px solid var(--char);scroll-margin-top:20px;text-wrap:pretty}
+.body h2 span{display:block;width:max-content;background:#000;color:#fff;font-size:14px;line-height:1.5;padding:3px 14px;margin-bottom:10px;letter-spacing:.1em}
+.body>p b{background:linear-gradient(transparent 64%,#f3dfb0 64%)}
+.sum{background:#fff;border:2px solid var(--char);position:relative;padding:54px 26px 22px;margin:34px 0}
+.sum>span{position:absolute;left:-2px;top:-2px;background:var(--char);color:#fff;font-weight:700;padding:5px 18px;font-size:15px}
+.sum ul,.sum ol{padding-left:1.3em}.sum li+li{margin-top:8px}
+figure{margin:30px 0 34px;border:1px solid var(--rule);background:#fbfaf8;padding:22px 22px 18px}
+figcaption{font:700 18px/1.6 "LP Mincho",serif;margin-bottom:16px;text-align:center}
+figcaption small{display:block;font:400 13px/1.6 "Hiragino Sans","Yu Gothic",sans-serif;color:var(--sub)}
+figure .bars div{grid-template-columns:7.6em 1fr 4.4em}
+figure .bars.w div{grid-template-columns:8.6em 1fr 3em}
+.post table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;letter-spacing:0}
+.post th{background:var(--char);color:#fff;font-size:13px;padding:8px 10px;text-align:right;line-height:1.5}
+.post td{border-bottom:1px solid var(--rule);padding:10px;text-align:right;line-height:1.5;white-space:nowrap}
+.post th:first-child,.post td:first-child{text-align:left;white-space:normal}
+.post td small{display:block;color:var(--sub);font-size:12px}
+.post tr.on td{background:#fbf3df;font-weight:700}
+.toc{position:sticky;top:24px;align-self:start;font-size:14px;line-height:1.65;border-top:2px solid var(--char);padding-top:14px}
+.toc>b{font:700 17px/1.5 "LP Mincho",serif}
+.toc ol{list-style:none;padding:0;margin-top:8px}
+.toc a{display:block;color:inherit;text-decoration:none;padding:9px 0;border-bottom:1px solid var(--rule)}
+.toc a:hover{color:var(--coral)}
+.toc.m-only{display:none}
+/* プロンプト */
+.copybox{border:2px solid var(--char);background:#fff;position:relative;padding:60px 26px 24px}
+.copybox>b{position:absolute;left:-2px;top:-2px;background:var(--char);color:#fff;font-size:16px;line-height:1.5;padding:6px 18px}
+.copybox button{font:inherit;font-weight:700;font-size:18px;width:100%;max-width:420px;margin:0 auto 10px;border:0;cursor:pointer;display:grid}
+.copybox button,.copybox button:hover{color:#fff}
+.copybox .st{min-height:1.9em;text-align:center;font-weight:700;color:var(--line);font-size:15px}
+.copybox textarea{width:100%;height:440px;font:14px/1.85 "Hiragino Sans","Yu Gothic",Meiryo,sans-serif;border:1px solid var(--rule);background:#fbfaf8;padding:18px;color:var(--ink);resize:vertical;letter-spacing:0;border-radius:0}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.tips{list-style:none;padding:0;max-width:800px;margin:0 auto;display:grid;gap:12px}
+.tips li{background:#fff;border:1px solid var(--rule);padding:18px 22px;line-height:1.85}
+.tips b{display:block;font:700 19px/1.6 "LP Mincho",serif;margin-bottom:4px}
+@media(max-width:1000px){.post .in{grid-template-columns:minmax(0,720px)}.toc.side{display:none}.toc.m-only{display:block;position:static;background:#fbfaf8;border:1px solid var(--rule);border-top:2px solid var(--char);padding:18px 20px;margin:0 0 36px}.toc.m-only a:last-child{border:0}}
+@media(max-width:760px){
+.phero{padding:0 0 34px}.phero .ph{position:relative;width:100%;height:290px;background-position:50% 12%;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.phero .in{margin-top:-104px}
+.postcard,.tri{grid-template-columns:1fr}.postcard .tx{padding:20px 18px 22px}
+.tri{gap:12px}.tri div{padding:18px 16px}
+.end .band{height:180px}
+.post{padding:26px 0 50px}.post .eye{margin:18px -20px 30px;width:auto}
+.body h2{margin-top:56px}figure{margin-inline:-8px;padding:18px 12px 14px}
+figure .bars div{grid-template-columns:7.2em 1fr 4em;gap:8px;font-size:13px;white-space:nowrap}figure .bars.w div{grid-template-columns:7.8em 1fr 2.8em}
+.post table{font-size:13px}.post th{font-size:11px;padding:7px 6px}.post td{padding:9px 6px}
+.sum{padding:52px 18px 18px}.copybox{padding:58px 14px 18px}}
